@@ -1,0 +1,269 @@
+{
+  "rung": "finetune",
+  "gate": {
+    "accuracy_threshold": 0.9,
+    "auc_threshold": 0.9,
+    "enforced": true
+  },
+  "rungs": {
+    "cosine": {
+      "name": "cosine to reference fingerprint (frozen FEN)",
+      "passed": false,
+      "attribution_accuracy": 0.5133333333333333,
+      "confusion_rows_true_cols_pred": [
+        [
+          72,
+          31,
+          97
+        ],
+        [
+          42,
+          104,
+          54
+        ],
+        [
+          42,
+          26,
+          132
+        ]
+      ],
+      "verification_auc_image_vs_reference": 0.6506125,
+      "verification_auc_image_vs_image": 0.5383241307230597,
+      "per_model": {
+        "pgan": {
+          "auc": 0.6868875,
+          "tau": 0.5737316012382507,
+          "tpr_at_tau": 0.11999999731779099,
+          "fpr_at_tau": 0.057499997317790985,
+          "mean_genuine": -0.10521569103002548,
+          "mean_impostor": -0.3152681589126587
+        },
+        "ddpm": {
+          "auc": 0.728125,
+          "tau": 0.4433172941207886,
+          "tpr_at_tau": 0.26999998092651367,
+          "fpr_at_tau": 0.054999999701976776,
+          "mean_genuine": 0.2544662356376648,
+          "mean_impostor": 0.03817125782370567
+        },
+        "ldm": {
+          "auc": 0.6675375,
+          "tau": 0.574479877948761,
+          "tpr_at_tau": 0.25999999046325684,
+          "fpr_at_tau": 0.08749999850988388,
+          "mean_genuine": 0.29884013533592224,
+          "mean_impostor": 0.1089995801448822
+        }
+      }
+    },
+    "probe": {
+      "name": "linear probe on the frozen 512-d encoder embedding",
+      "passed": false,
+      "attribution_accuracy": 0.5033333333333333,
+      "confusion_rows_true_cols_pred": [
+        [
+          92,
+          49,
+          59
+        ],
+        [
+          23,
+          135,
+          42
+        ],
+        [
+          66,
+          59,
+          75
+        ]
+      ],
+      "verification_auc_image_vs_reference": 0.6895208333333334,
+      "verification_auc_image_vs_image": 0.5663913952400893,
+      "per_model": {
+        "pgan": {
+          "auc": 0.6676124999999999,
+          "tau": 0.6589388847351074,
+          "tpr_at_tau": 0.16499999165534973,
+          "fpr_at_tau": 0.06499999761581421,
+          "mean_genuine": 0.41392382979393005,
+          "mean_impostor": 0.28313615918159485
+        },
+        "ddpm": {
+          "auc": 0.77185,
+          "tau": 0.7205586433410645,
+          "tpr_at_tau": 0.17999999225139618,
+          "fpr_at_tau": 0.044999998062849045,
+          "mean_genuine": 0.501869797706604,
+          "mean_impostor": 0.26282551884651184
+        },
+        "ldm": {
+          "auc": 0.6064625,
+          "tau": 0.5272336006164551,
+          "tpr_at_tau": 0.16499999165534973,
+          "fpr_at_tau": 0.08249999582767487,
+          "mean_genuine": 0.37816527485847473,
+          "mean_impostor": 0.30705881118774414
+        }
+      }
+    },
+    "finetune": {
+      "name": "FEN + encoder fine-tuned end-to-end with a 3-way head",
+      "passed": true,
+      "attribution_accuracy": 0.94,
+      "confusion_rows_true_cols_pred": [
+        [
+          196,
+          1,
+          3
+        ],
+        [
+          2,
+          191,
+          7
+        ],
+        [
+          5,
+          18,
+          177
+        ]
+      ],
+      "verification_auc_image_vs_reference": 0.9885034722222222,
+      "verification_auc_image_vs_image": 0.9645532340871021,
+      "per_model": {
+        "pgan": {
+          "auc": 0.996575,
+          "tau": 0.5979907512664795,
+          "tpr_at_tau": 0.9799999594688416,
+          "fpr_at_tau": 0.017500000074505806,
+          "mean_genuine": 0.9718682765960693,
+          "mean_impostor": 0.02156817354261875
+        },
+        "ddpm": {
+          "auc": 0.9898375,
+          "tau": 0.4708905518054962,
+          "tpr_at_tau": 0.9549999833106995,
+          "fpr_at_tau": 0.04749999940395355,
+          "mean_genuine": 0.9528558254241943,
+          "mean_impostor": 0.05008769407868385
+        },
+        "ldm": {
+          "auc": 0.9812625,
+          "tau": 0.06143771857023239,
+          "tpr_at_tau": 0.9099999666213989,
+          "fpr_at_tau": 0.057499997317790985,
+          "mean_genuine": 0.8690298199653625,
+          "mean_impostor": 0.03146712854504585
+        }
+      }
+    }
+  },
+  "raw_pixel_control_accuracy": 0.5516666769981384,
+  "parse": {
+    "pgan": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1838,
+        0.1726,
+        0.0192,
+        0.0477,
+        0.1429,
+        0.4999,
+        0.3182,
+        0.4407,
+        0.0441
+      ],
+      "self_agreement": 0.9094117283821106
+    },
+    "ddpm": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1678,
+        0.1695,
+        0.0168,
+        0.0426,
+        0.1288,
+        0.4606,
+        0.3088,
+        0.4226,
+        0.0365
+      ],
+      "self_agreement": 0.9005882143974304
+    },
+    "ldm": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1557,
+        0.156,
+        0.0134,
+        0.0365,
+        0.1398,
+        0.48,
+        0.3082,
+        0.4431,
+        0.0351
+      ],
+      "self_agreement": 0.9229411482810974
+    }
+  },
+  "parse_heads_differing": {
+    "pgan_vs_ddpm": 0,
+    "pgan_vs_ldm": 0,
+    "ddpm_vs_ldm": 0
+  },
+  "n_test_per_model": 200,
+  "fpr_target": 0.05
+}

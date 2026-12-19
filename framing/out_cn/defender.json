@@ -1,0 +1,169 @@
+{
+  "rung": "finetune_cn",
+  "gate": {
+    "accuracy_threshold": 0.9,
+    "auc_threshold": 0.9,
+    "enforced": false
+  },
+  "rungs": {
+    "finetune_cn": {
+      "name": "fine-tuned FEN + encoder on per-channel standardised images (colour-normalised ablation)",
+      "passed": false,
+      "attribution_accuracy": 0.8016666666666666,
+      "confusion_rows_true_cols_pred": [
+        [
+          165,
+          12,
+          23
+        ],
+        [
+          4,
+          175,
+          21
+        ],
+        [
+          16,
+          43,
+          141
+        ]
+      ],
+      "verification_auc_image_vs_reference": 0.9279763888888888,
+      "verification_auc_image_vs_image": 0.8387323498045784,
+      "per_model": {
+        "pgan": {
+          "auc": 0.9579187499999999,
+          "tau": 0.7659118175506592,
+          "tpr_at_tau": 0.8149999976158142,
+          "fpr_at_tau": 0.03999999910593033,
+          "mean_genuine": 0.8340493440628052,
+          "mean_impostor": 0.054976120591163635
+        },
+        "ddpm": {
+          "auc": 0.93473125,
+          "tau": 0.9934012293815613,
+          "tpr_at_tau": 0.73499995470047,
+          "fpr_at_tau": 0.07499999552965164,
+          "mean_genuine": 0.8731690645217896,
+          "mean_impostor": 0.1392398178577423
+        },
+        "ldm": {
+          "auc": 0.8957312500000001,
+          "tau": 0.9718519449234009,
+          "tpr_at_tau": 0.5849999785423279,
+          "fpr_at_tau": 0.057499997317790985,
+          "mean_genuine": 0.6924082636833191,
+          "mean_impostor": 0.10597070306539536
+        }
+      }
+    }
+  },
+  "raw_pixel_control_accuracy": 0.5516666769981384,
+  "parse": {
+    "pgan": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1838,
+        0.1726,
+        0.0192,
+        0.0477,
+        0.1429,
+        0.4999,
+        0.3182,
+        0.4407,
+        0.0441
+      ],
+      "self_agreement": 0.9094117283821106
+    },
+    "ddpm": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1678,
+        0.1695,
+        0.0168,
+        0.0426,
+        0.1288,
+        0.4606,
+        0.3088,
+        0.4226,
+        0.0365
+      ],
+      "self_agreement": 0.9005882143974304
+    },
+    "ldm": {
+      "discrete_ref": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "continuous_ref": [
+        0.1557,
+        0.156,
+        0.0134,
+        0.0365,
+        0.1398,
+        0.48,
+        0.3082,
+        0.4431,
+        0.0351
+      ],
+      "self_agreement": 0.9229411482810974
+    }
+  },
+  "parse_heads_differing": {
+    "pgan_vs_ddpm": 0,
+    "pgan_vs_ldm": 0,
+    "ddpm_vs_ldm": 0
+  },
+  "n_test_per_model": 200,
+  "fpr_target": 0.05
+}

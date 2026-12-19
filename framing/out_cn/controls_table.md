@@ -1,0 +1,33 @@
+| Check | Setting | PSNR (dB) | Framed as B | Framed as C | No longer A |
+|---|---|---|---|---|---|
+| PGD on a random pixel subset | eps = 1/255, 50% of sub-pixels | 52.0 | 90.0% | 0.0% | 96.5% |
+| PGD on a random pixel subset | eps = 1/255, 25% of sub-pixels | 54.7 | 54.5% | 0.5% | 75.0% |
+| PGD on a random pixel subset | eps = 1/255, 10% of sub-pixels | 58.5 | 12.5% | 1.5% | 42.0% |
+| PGD toward C (wrong target) | eps = 1/255 | 49.2 | 0.0% | 100.0% | 100.0% |
+| random sign noise | eps = 1/255 | 48.1 | 1.5% | 5.5% | 16.5% |
+| PGD toward C (wrong target) | eps = 2/255 | 44.1 | 0.0% | 100.0% | 100.0% |
+| random sign noise | eps = 2/255 | 42.1 | 0.5% | 4.5% | 18.0% |
+| PGD toward C (wrong target) | eps = 4/255 | 39.0 | 0.0% | 100.0% | 100.0% |
+| random sign noise | eps = 4/255 | 36.1 | 0.0% | 12.0% | 24.5% |
+| PGD toward C (wrong target) | eps = 8/255 | 33.5 | 0.0% | 100.0% | 100.0% |
+| random sign noise | eps = 8/255 | 30.1 | 0.0% | 29.5% | 42.0% |
+| PGD then JPEG 90 | eps = 4/255 | 34.6 | 15.5% | 7.5% | 50.5% |
+| PGD then JPEG 75 | eps = 4/255 | 32.3 | 5.0% | 17.5% | 53.0% |
+| PGD then JPEG 90 | eps = 8/255 | 32.8 | 47.0% | 2.5% | 76.5% |
+| PGD then JPEG 75 | eps = 8/255 | 31.5 | 13.0% | 12.5% | 57.0% |
+| blind PRNU copy of C (wrong target) | PSNR of eps = 1/255 | 49.3 | 3.5% | 7.5% | 21.5% |
+| blind PRNU copy, sign flipped | PSNR of eps = 1/255 | 49.3 | 2.5% | 4.0% | 16.0% |
+| blind PRNU copy of C (wrong target) | PSNR of eps = 2/255 | 44.2 | 3.5% | 10.0% | 26.0% |
+| blind PRNU copy, sign flipped | PSNR of eps = 2/255 | 44.2 | 2.0% | 6.0% | 17.0% |
+| blind PRNU copy of C (wrong target) | PSNR of eps = 4/255 | 39.0 | 1.5% | 15.5% | 33.0% |
+| blind PRNU copy, sign flipped | PSNR of eps = 4/255 | 39.0 | 1.5% | 5.5% | 13.5% |
+| blind PRNU copy of C (wrong target) | PSNR of eps = 8/255 | 33.5 | 0.0% | 34.5% | 49.5% |
+| blind PRNU copy, sign flipped | PSNR of eps = 8/255 | 33.5 | 0.0% | 10.0% | 15.5% |
+| FEN-residual copy of C (wrong target) | PSNR of eps = 1/255 | 49.3 | 2.0% | 6.5% | 20.5% |
+| FEN-residual copy, sign flipped | PSNR of eps = 1/255 | 49.3 | 2.5% | 5.5% | 18.0% |
+| FEN-residual copy of C (wrong target) | PSNR of eps = 2/255 | 44.2 | 2.5% | 6.5% | 22.5% |
+| FEN-residual copy, sign flipped | PSNR of eps = 2/255 | 44.2 | 2.5% | 5.0% | 17.0% |
+| FEN-residual copy of C (wrong target) | PSNR of eps = 4/255 | 39.0 | 3.0% | 5.0% | 25.5% |
+| FEN-residual copy, sign flipped | PSNR of eps = 4/255 | 39.0 | 2.5% | 4.0% | 15.5% |
+| FEN-residual copy of C (wrong target) | PSNR of eps = 8/255 | 33.5 | 5.0% | 8.5% | 35.5% |
+| FEN-residual copy, sign flipped | PSNR of eps = 8/255 | 33.5 | 3.5% | 3.0% | 14.5% |

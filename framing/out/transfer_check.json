@@ -1,0 +1,32 @@
+{
+ "clean_accuracy": {
+  "surrogate": 0.8966667056083679,
+  "defender": 0.9399999976158142
+ },
+ "pgd_on_surrogate": [
+  {
+   "eps": 1,
+   "framed_on_surrogate": 0.7949999570846558,
+   "framed_on_defender": 0.004999999888241291,
+   "verdict_agreement": 0.17499999701976776
+  },
+  {
+   "eps": 2,
+   "framed_on_surrogate": 0.9899999499320984,
+   "framed_on_defender": 0.004999999888241291,
+   "verdict_agreement": 0.009999999776482582
+  },
+  {
+   "eps": 4,
+   "framed_on_surrogate": 1.0,
+   "framed_on_defender": 0.0,
+   "verdict_agreement": 0.0
+  },
+  {
+   "eps": 8,
+   "framed_on_surrogate": 1.0,
+   "framed_on_defender": 0.0,
+   "verdict_agreement": 0.0
+  }
+ ]
+}
